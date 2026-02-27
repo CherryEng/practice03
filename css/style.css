@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+/* WebFonts */
+/* 見出し：Roboto */
+/* 段落文章：Noto Sans JP*/
+/* →文字の太さは画面を踏まえて自身で調整！ */
+
+/* BOXの視覚化（画面完成後コメントアウト） */
+/* * {
+  border: 1px solid #333;
+} */
+
+/* 文字の基本設定 */
+html {
+  font-size: 14px;
+  font-family: "Noto Sans JP", sans-serif;
+  line-height: 1.6;
+  letter-spacing: 0.08em; 
+}
+h1 {
+  font-size: 2.5rem;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+}
+p {
+  font-size: 1rem;
+}
+address {
+  font-size: 2rem;
+  font-weight: 600;
+}
+.time {
+  font-size: 0.9rem;
+}
+a {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+/* レイアウト設定 */
+body {
+  background-color: #fbf369;
+  text-align: center;
+  padding-top: 4rem;
+}
+h1 {
+  margin-bottom: 1.5em;
+}
+p {
+  margin-bottom: 1em;
+}
+.time {
+  margin-bottom: 2em;
+}
